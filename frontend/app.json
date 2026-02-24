@@ -1,0 +1,25 @@
+{
+  "expo": {
+    "name": "RelayPoint",
+    "slug": "relaypoint-ops",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./public/icon.png",
+    "userInterfaceStyle": "dark",
+    "splash": {
+      "backgroundColor": "#000D2E"
+    },
+    "platforms": ["ios", "android", "web"],
+    "web": {
+      "bundler": "metro",
+      "output": "static",
+      "favicon": "./public/favicon.ico",
+      "name": "RelayPoint Ops",
+      "lang": "en",
+      "description": "AI-powered hospitality workflow automation"
+    },
+    "experiments": {
+      "baseUrl": "/RelayPoint-Ops-Management"
+    }
+  }
+}
